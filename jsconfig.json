@@ -1,0 +1,9 @@
+{
+  "compilerOptions": {
+    "jsx": "react-jsx",
+    "checkJs": false,
+    "baseUrl": "./",
+    "paths": {}
+  },
+  "exclude": ["node_modules", "dist", "build"]
+}
